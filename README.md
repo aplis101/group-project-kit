@@ -32,12 +32,15 @@ The people and numbers in these pictures are invented.
 
 ## Install
 
-1. Download `group-project-kit.skill` from the [latest release](../../releases/latest).
-2. Send the file to Claude and say: **"Add this skill."**
+Copy this and send it to [Claude Code](https://claude.com/claude-code):
 
-In Claude Code you can also copy the [`group-project-kit`](group-project-kit) folder into `~/.claude/skills/`.
+```
+Add this skill: https://github.com/aplis101/group-project-kit
+```
 
 It needs Python 3.9+ and Chrome, Edge or Chromium. For the Word pages and image previews: `pip install python-docx pymupdf`.
+
+<sub>For Claude: the skill is the [`group-project-kit`](group-project-kit) folder of this repository. Copy that folder to `~/.claude/skills/group-project-kit`. In a Claude app without access to your computer, use the `.skill` file from the [latest release](../../releases/latest) instead.</sub>
 
 ## Use
 
