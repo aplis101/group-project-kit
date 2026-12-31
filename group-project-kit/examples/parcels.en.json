@@ -1,0 +1,22 @@
+{
+ "lang": "en", "lang2": null,
+ "course": "Operations Management", "group": "Team 4", "task": "P06 Parcel Desk", "title": "Dorm Parcel Desk", "when": "Tue, 9:00 am", "time_limit": 3, "due_parts": "Sun, 8:00 pm", "due_final": "Mon, 8:00 pm",
+ "brief": {"task_text": "Find one campus service that loses time. Show the cause and propose one change. 3 minutes.",
+  "context": ["Case: the dorm parcel desk. All numbers are invented for practice.", "80 parcels arrive each day. Finding one takes 3 minutes, so staff spend 240 minutes a day searching.", "Our choice: shelves numbered by room. Target: 1 minute per parcel."]},
+ "team": {
+  "lina": {"name": "Lina Moss", "role": ["Data"], "part": "Cause and numbers", "question": "Where do the 3 minutes go?", "cover": ["The steps from arrival to pickup"], "facts": ["80 parcels a day"], "explain": ["How 240 minutes is calculated"], "role_answer": ["I timed the steps and worked out the daily total."]},
+  "omar": {"name": "Omar Reed", "role": ["Solution"], "part": "Proposal", "question": "Which change saves the most time for the least money?", "cover": ["Three options, one choice"], "facts": ["Target: 1 minute per parcel"], "explain": ["Why we did not choose lockers"], "role_answer": ["I compared the options and wrote the proposal."]}},
+ "core": [["Problem", "staff search 3 minutes for each parcel."], ["Finding", "that is 240 minutes every day."], ["Answer", "number the shelves by room."]],
+ "info": [["Lina shares the screen. Say \"next slide\"."]],
+ "slides": [
+  {"by": "lina", "sec": 25, "layout": "cover", "kicker": "Campus service review", "title": "Four hours a day spent **looking for parcels**", "sub": "**Case:** the dorm parcel desk.\n**Question:** what is the cheapest fix?", "visual": {"left": {"label": "Today", "big": "3", "note": "minutes per parcel"}, "right": {"label": "Target", "big": "1", "note": "minute per parcel"}, "caption": "Invented numbers for practice"},
+   "say": [["Hello", "Good morning. | We are *Team 4*, | and we looked at the parcel desk."], ["Hook", "Staff spend *four hours* a day | just looking for parcels."]], "next": ["I'll show you why."]},
+  {"by": "lina", "sec": 30, "layout": "stats", "title": "80 parcels at 3 minutes each is 240 minutes a day", "items": [{"v": "80", "t": "parcels a day"}, {"v": "3 min", "t": "to find one", "tone": "bad"}, {"v": "240 min", "t": "searching, every day", "d": "80 × 3", "tone": "bad"}], "bars_title": "Minutes of searching per day", "bars": [{"label": "Today", "value": 240, "tone": "bad"}, {"label": "With numbered shelves", "value": 80, "tone": "good"}],
+   "say": [["Total", "We get *80* parcels a day, | and each takes *3* minutes to find."], ["Cause", "They are stacked by arrival time, | not by room."]], "next": ["Omar will show the fix."],
+   "know": [["240 minutes", "80 parcels × 3 minutes."]], "ask": [["Did you time every parcel?", "No, these are practice numbers. A real study would time at least 30."]]},
+  {"by": "omar", "sec": 35, "layout": "options", "title": "Numbered shelves beat lockers on cost", "items": [{"t": "Smart lockers", "d": ["Fastest pickup", "High cost, months to install"]}, {"t": "Shelves by room (our choice)", "d": ["1 minute per parcel", "Only labels and one afternoon"], "pick": true}, {"t": "More staff", "d": ["Same search, more people"]}], "cards": [{"t": "What would change our mind", "d": "If parcels pass 200 a day, lockers start to make sense."}],
+   "say": [["Options", "We compared three options."], ["Choice", "Shelves numbered *by room* | bring it down to *1 minute*."], ["Ask", "We ask for one afternoon | to label the shelves. | Any questions?"]],
+   "ask": [["Why not lockers?", "They cost far more, and 80 parcels a day does not need them."]]}],
+ "summary": [["Cause", "Parcels are stacked by arrival time."], ["Change", "Number the shelves by room."]],
+ "qa": [["all", "What is the weak point of this analysis?", "The numbers are invented. Real timing comes first."]]
+}

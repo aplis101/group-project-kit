@@ -1,0 +1,349 @@
+{
+ "lang": "en",
+ "lang2": "ar",
+ "course": "Work System Design",
+ "group": "Group 2",
+ "lecturer": "Example lecturer",
+ "task": "P05 Canteen Case Study",
+ "title": "The Campus Canteen Queue",
+ "when": "Monday, 10:00 AM",
+ "time_limit": 4,
+ "due_parts": "Friday, 8:00 PM",
+ "due_final": "Sunday, 8:00 PM",
+ "brief": {
+  "task_text": "Pick one campus service with a long queue. Explain the cause with data, compare at least 3 alternatives, then recommend one. Maximum 4 minutes.",
+  "context": ["Case: the campus canteen from 12:00 to 1:00 PM. Every number here is invented for practice.", "Data: 150 students arrive in 1 hour. There is 1 cashier at 40 seconds per order, so capacity is 90 orders per hour.", "Main problem: 60 orders are not served in that hour. The average wait is 18 minutes.", "Our choice: order by QR. Target wait 8 minutes. A 4-week trial."],
+  "links": [
+   ["Task folder", "(paste the folder link)"],
+   ["Lecturer's brief", "(paste the brief link)"]
+  ]
+ },
+ "team": {
+  "nadia": {
+   "name": "Nadia Putri",
+   "role": ["Coordinator"],
+   "part": "Problem and recommendation",
+   "color": "#F07D00",
+   "question": "Why does the canteen queue need fixing, and what did we decide?",
+   "cover": ["The problem in 2-3 sentences", "The final decision and the reason"],
+   "facts": ["The wait is 18 minutes now, the target is 8"],
+   "explain": ["Why we do not simply add a cashier"],
+   "role_answer": ["I am the coordinator. I joined the parts and wrote the recommendation.", "أنا المنسّقة: جمعتُ الأجزاء وكتبتُ التوصية."]
+  },
+  "bagas": {
+   "name": "Bagas Pratama",
+   "role": ["Data analyst"],
+   "part": "Flow and data",
+   "color": "#1E88E5",
+   "question": "At which step does the queue form, and how big is it?",
+   "cover": ["The flow from arriving to getting the food", "Arrivals compared with cashier capacity"],
+   "facts": ["150 arrive, capacity is 90 per hour"],
+   "explain": ["How 40 seconds becomes a capacity of 90"],
+   "role_answer": ["I am the data analyst. I calculated the cashier capacity.", "أنا محلل البيانات: حسبتُ طاقة الكاشير."]
+  },
+  "yusuf": {
+   "name": "Yusuf Hasan",
+   "role": ["Solution analyst"],
+   "part": "Options and plan",
+   "color": "#2E7D32",
+   "question": "What are the 3 options, and which one makes the most sense?",
+   "cover": ["Pros and cons of each option", "The 4-week trial plan"],
+   "facts": ["A second cashier costs $160 a month, QR costs $20"],
+   "explain": ["What happens if we miss the target"],
+   "role_answer": ["I am the solution analyst. I compared the 3 options.", "أنا محلل الحلول: قارنتُ البدائل الثلاثة."]
+  }
+ },
+ "core": [
+  ["Problem", "an 18-minute wait, because 1 cashier is not enough.", "المشكلة: الانتظار ١٨ دقيقة لأن كاشيراً واحداً لا يكفي."],
+  ["Finding", "150 arrive, only 90 are served per hour.", "وجدنا أن ١٥٠ طالباً يأتون، ويُخدم ٩٠ فقط في الساعة."],
+  ["Solution", "order by QR, with a 4-week trial.", "الحل: الطلب بالرمز، وتجربة ٤ أسابيع."]
+ ],
+ "info": [
+  ["Arrive 10 minutes before class.", "ادخل قبل الحصة بعشر دقائق."],
+  ["Nadia shares the screen. Say \"next slide\".", "نادية تشارك الشاشة، وقل «الشريحة التالية»."],
+  ["If someone is absent, the next person reads their part.", "إن غاب أحد، يقرأ التالي جزءه."]
+ ],
+ "slides": [
+  {
+   "by": "nadia",
+   "sec": 30,
+   "layout": "cover",
+   "kicker": "Work system design · case study",
+   "title": "18 minutes in line for lunch: **order first**, then come",
+   "sub": "**Case:** campus canteen, 12:00 to 1:00 PM.\n**Question:** how do we shorten the queue without a big cost?",
+   "visual": {
+    "left": {
+     "label": "Now",
+     "big": "18",
+     "note": "minutes waiting"
+    },
+    "sign": "→",
+    "right": {
+     "label": "Target",
+     "big": "8",
+     "note": "minutes waiting"
+    },
+    "caption": "All numbers are invented examples"
+   },
+   "say": [
+    ["Greeting", "Good morning. | We are *Group 2*, | and we looked at the canteen queue.", "صباح الخير. نحن المجموعة ٢، نعرض مشكلة طابور كافتيريا الجامعة."],
+    ["Example", "Imagine: | the break is only one hour, | but *18 minutes* go to waiting in line.", "تخيّلوا: الاستراحة ساعة واحدة، و١٨ دقيقة منها تضيع في الطابور."],
+    ["Answer", "Our idea: | *order by QR first*, | then come.", "اقتراحنا: اطلب بالرمز أولاً، ثم تعال."]
+   ],
+   "next": ["Bagas will show where the queue forms.", "باغاس سيبيّن أين يتكوّن الطابور."],
+   "know": [
+    ["Why the canteen", "Every student uses it, and its data is easy to count.", "كل الطلاب يستعملونها، وبياناتها سهلة الحساب."]
+   ],
+   "ask": [
+    ["Is this real data?", "No. These are practice numbers, and the slide says so.", "هل البيانات حقيقية؟", "لا، أرقام مثال للتدريب، وكتبنا ذلك في الشريحة."]
+   ]
+  },
+  {
+   "by": "bagas",
+   "sec": 35,
+   "layout": "flow",
+   "title": "The queue forms at the cashier, not in the kitchen",
+   "nodes": [
+    {
+     "t": "Arrive",
+     "d": "150 people",
+     "marks": [2]
+    },
+    {
+     "t": "Cashier",
+     "d": "order and pay",
+     "key": true,
+     "mark": 1,
+     "marks": [3]
+    },
+    {
+     "t": "Kitchen",
+     "d": "prepares the food"
+    },
+    {
+     "t": "Collect",
+     "d": "food is ready"
+    }
+   ],
+   "cards": [
+    {
+     "mark": 1,
+     "t": "Only 1 cashier",
+     "d": "40 seconds for every order."
+    },
+    {
+     "mark": 2,
+     "t": "Everyone at once",
+     "d": "Most classes end at 12:00."
+    },
+    {
+     "mark": 3,
+     "t": "Choosing at the counter",
+     "d": "They read the menu when it is their turn."
+    }
+   ],
+   "say": [
+    ["Flow", "Students arrive, | order at the cashier, | then the kitchen prepares the food.", "يأتي الطالب، يطلب عند الكاشير، ثم يجهّز المطبخ الطعام."],
+    ["Problem", "The queue is at the *cashier*. | One order takes *40 seconds*.", "الطابور عند الكاشير، والطلب الواحد يأخذ ٤٠ ثانية."],
+    ["Cause", "Everyone comes at once, | and chooses the food at the counter.", "الكل يأتي معاً، ويختار الطعام وهو أمام الكاشير."]
+   ],
+   "next": ["Now let us look at the numbers.", "والآن نرى الأرقام."],
+   "know": [
+    ["Bottleneck", "The slowest step. It sets the speed of the whole process.", "أبطأ خطوة، وهي التي تحدد سرعة العملية كلها."]
+   ],
+   "ask": [
+    ["Why not the kitchen?", "In this example the food is ready before 12:00.", "لماذا ليس المطبخ؟", "في هذا المثال الطعام مجهّز قبل الساعة ١٢."]
+   ]
+  },
+  {
+   "by": "bagas",
+   "sec": 30,
+   "layout": "stats",
+   "title": "150 arrive, but the cashier can only serve 90",
+   "items": [
+    {
+     "v": "150",
+     "t": "students arrive",
+     "d": "12:00 to 1:00 PM"
+    },
+    {
+     "v": "90",
+     "t": "capacity of 1 cashier",
+     "d": "3,600 seconds ÷ 40 seconds"
+    },
+    {
+     "v": "60",
+     "t": "not served",
+     "d": "pushed into the next hour",
+     "tone": "bad"
+    }
+   ],
+   "bars_title": "Orders per hour",
+   "bars": [
+    {
+     "label": "Arriving",
+     "value": 150,
+     "tone": "bad"
+    },
+    {
+     "label": "Capacity now",
+     "value": 90
+    },
+    {
+     "label": "Cashier after QR",
+     "value": 90,
+     "show": "90 = enough",
+     "tone": "good"
+    }
+   ],
+   "cards": [
+    {
+     "t": "Why QR helps",
+     "d": "If 60 people order by QR, only 90 people need the cashier."
+    }
+   ],
+   "say": [
+    ["Arrive", "In one hour, | *150* students come.", "في ساعة واحدة يأتي ١٥٠ طالباً."],
+    ["Capacity", "The cashier can only serve *90*, | so *60* people are left.", "الكاشير يخدم ٩٠ فقط، فيبقى ٦٠ بلا خدمة."],
+    ["Meaning", "If those 60 order by QR, | one cashier is *enough*.", "لو طلب هؤلاء الستون بالرمز، لكفى الكاشير."]
+   ],
+   "next": ["Yusuf will compare the options.", "يوسف سيقارن بين الخيارات."],
+   "know": [
+    ["The number 90", "1 hour = 3,600 seconds. 3,600 ÷ 40 = 90 orders.", "الساعة ٣٦٠٠ ثانية، نقسمها على ٤٠ فتكون ٩٠ طلباً."]
+   ],
+   "ask": [
+    ["What if fewer than 60 use QR?", "There is still a queue, but a shorter one. That is why we run a trial.", "ماذا لو استعمل الرمز أقل من ٦٠؟", "يبقى طابور لكنه أقصر، ولهذا نجرّب أولاً."]
+   ]
+  },
+  {
+   "by": "yusuf",
+   "sec": 40,
+   "layout": "options",
+   "title": "QR is cheaper, a second cashier is the backup",
+   "items": [
+    {
+     "t": "Add 1 cashier",
+     "d": ["Capacity goes up to 180", "Costs $160 a month", "Only busy 1 hour a day"]
+    },
+    {
+     "t": "Order by QR (our choice)",
+     "d": ["The cashier serves the other 90", "Costs $20 a month", "Risk: not everyone will use it"],
+     "pick": true
+    },
+    {
+     "t": "Staggered breaks",
+     "d": ["No cost", "Every class schedule has to change"]
+    }
+   ],
+   "cards": [
+    {
+     "t": "If QR is not enough",
+     "d": "After 4 weeks, if the wait is still over 8 minutes, add a cashier from 12:00 to 1:00 PM."
+    }
+   ],
+   "say": [
+    ["Three", "There are three options. | I compare the cost and the result.", "عندنا ثلاثة خيارات، أقارن التكلفة والنتيجة."],
+    ["Cashier", "A second cashier works well, | but costs *$160* a month.", "الكاشير الثاني قوي، لكنه يكلّف ١٦٠ دولاراً شهرياً."],
+    ["QR", "QR costs only *$20*, | and the current cashier is enough.", "الرمز ٢٠ دولاراً فقط، والكاشير الحالي يكفي."],
+    ["Backup", "If it does not work, | then we add a cashier.", "وإن لم ينجح، نضيف كاشيراً."]
+   ],
+   "know": [
+    ["Staggered breaks", "We did not choose it because it changes every department's schedule.", "لم نختر تقسيم الاستراحة لأنه يغيّر جداول كل الأقسام."]
+   ],
+   "ask": [
+    ["What about students without a phone?", "The cashier stays open. QR only shortens the line.", "ماذا عن طالب بلا هاتف؟", "الكاشير يبقى مفتوحاً، والرمز يخفف الطابور فقط."]
+   ]
+  },
+  {
+   "by": "yusuf",
+   "sec": 30,
+   "layout": "plan",
+   "title": "A 4-week trial, then decide with data",
+   "phases": [
+    {
+     "t": "Week 1",
+     "d": "Measure the wait. Put the QR code at the door."
+    },
+    {
+     "t": "Weeks 2-3",
+     "d": "Order by QR before 12:00. Count the orders."
+    },
+    {
+     "t": "Week 4",
+     "d": "Compare with the target. Decide."
+    }
+   ],
+   "cols": ["What we measure", "Now", "Target", "Owner"],
+   "rows": [
+    ["Average wait", "18 minutes", "8 minutes", "Canteen manager"],
+    ["QR orders per hour", "0", "60", "Our group"],
+    ["Wrong orders", "not measured yet", "under 2%", "Kitchen"]
+   ],
+   "say": [
+    ["Start", "In the first week, | we measure and put up the QR code.", "في الأسبوع الأول نقيس ونضع الرمز."],
+    ["Target", "The target | is an *8-minute* wait, | and *60* QR orders.", "الهدف: انتظار ٨ دقائق، و٦٠ طلباً بالرمز."],
+    ["End", "In week four, | we decide with *data*.", "وفي الأسبوع الرابع نقرّر بالبيانات."]
+   ],
+   "next": ["Nadia will close.", "نادية ستختم."],
+   "ask": [
+    ["Why 4 weeks?", "Long enough to see a new habit, and still cheap.", "لماذا ٤ أسابيع؟", "تكفي لنرى العادة الجديدة، وتكلفتها قليلة."]
+   ]
+  },
+  {
+   "by": "nadia",
+   "sec": 25,
+   "layout": "plan",
+   "title": "What we ask for: a 4-week trial",
+   "phases": [
+    {
+     "t": "Decision",
+     "d": "Start QR orders in one canteen."
+    },
+    {
+     "t": "Cost",
+     "d": "$20 for 1 month."
+    },
+    {
+     "t": "Proof",
+     "d": "The wait is measured every week."
+    }
+   ],
+   "end": "Start with what is **cheap and easy to measure**. Thank you. Any questions?",
+   "say": [
+    ["Ask", "So we ask for | a *4-week trial* | in one canteen.", "إذن نطلب الإذن بتجربة ٤ أسابيع في كافتيريا واحدة."],
+    ["Reason", "The cost is small, | and the result *can be measured*.", "التكلفة قليلة، والنتيجة تُقاس."],
+    ["Close", "Thank you. | Any questions?", "شكراً لكم. هل من أسئلة؟"]
+   ],
+   "ask": [
+    ["What is the biggest risk?", "Students may not use QR. That is why we count the orders every week.", "ما أكبر خطر؟", "ألا يستعمل الطلاب الرمز، ولهذا نسجّل العدد كل أسبوع."]
+   ]
+  }
+ ],
+ "appendix": [
+  {
+   "layout": "table",
+   "title": "Assumptions and how we calculated",
+   "cols": ["Number", "Source", "Note"],
+   "rows": [
+    ["150 people", "Invented example", "Replace with a real count"],
+    ["40 seconds", "Invented example", "Measure at least 30 orders"],
+    ["90 per hour", "3,600 ÷ 40", "Capacity of 1 cashier"],
+    ["60 people", "150 − 90", "Need to move to QR"]
+   ]
+  }
+ ],
+ "summary": [
+  ["Problem", "An 18-minute wait from 12:00 to 1:00 PM.", "الانتظار ١٨ دقيقة بين ١٢ والواحدة ظهراً."],
+  ["Cause", "150 arrive, 1 cashier can only serve 90.", "يأتي ١٥٠، وكاشير واحد يخدم ٩٠."],
+  ["Options", "A second cashier, QR, or staggered breaks.", "كاشير ثانٍ، أو الرمز، أو تقسيم وقت الاستراحة."],
+  ["Decision", "QR first. An extra cashier if we miss the target.", "الرمز أولاً، ثم كاشير إضافي إن لم نصل إلى الهدف."]
+ ],
+ "qa": [
+  ["nadia", "Why not just add a cashier?", "It costs 8 times more, and is only busy 1 hour a day.", "لماذا لا نضيف كاشيراً مباشرة؟", "تكلفته ٨ أضعاف، وهو مشغول ساعة واحدة في اليوم."],
+  ["all", "What is the weakness of this analysis?", "The numbers are examples. In a real case, measure first.", "ما ضعف هذا التحليل؟", "الأرقام مثال، وفي الواقع يجب القياس أولاً."]
+ ],
+ "terms": [
+  ["Bottleneck", "The slowest step in a process.", "عنق الزجاجة: أبطأ خطوة في العملية."],
+  ["Capacity", "The most that can be served.", "الطاقة: أكبر عدد يمكن خدمته."]
+ ]
+}
