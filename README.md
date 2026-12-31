@@ -2,9 +2,9 @@
 
 A Claude skill that organizes a group assignment from the lecturer's brief to presentation day.
 
-[![Watch the 33-second demo](docs/demo.jpg)](docs/demo.mp4)
+[![Watch the 33-second demo](docs/demo.jpg)](https://aplis101.github.io/group-project-kit/)
 
-**[Watch the 33-second demo](docs/demo.mp4)**
+**[Watch the 33-second demo](https://aplis101.github.io/group-project-kit/)**
 
 ## What you get
 
