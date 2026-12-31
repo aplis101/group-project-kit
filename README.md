@@ -47,7 +47,7 @@ Ask in your own words:
 - "Make our slides. We have 4 minutes."
 - "Help us get ready for tomorrow. I present in English but understand Arabic better."
 
-If your Claude is already connected to your course platform or chat, it can read the assignment and names from there. Connecting it is a separate setup and is not part of this skill.
+If your Claude is already connected to your course platform or chat, it can read the assignment and names from there. Connecting it is a separate setup and is not part of this skill. For WhatsApp, use the companion skill [WhatsApp Assistant](https://github.com/aplis101/whatsapp-assistant).
 
 ## Make it yours
 
